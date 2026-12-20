@@ -1,0 +1,7 @@
+interface:
+  display_name: "Årshjulet"
+  short_description: "Gör ett årshjul som klistras in i Årshjulet"
+  icon_small: "./assets/promptbanken-mark.png"
+  icon_large: "./assets/promptbanken-icon-512.png"
+  brand_color: "#0b63ce"
+  default_prompt: "Använd $arshjulet och gör ett årshjul av mitt underlag."

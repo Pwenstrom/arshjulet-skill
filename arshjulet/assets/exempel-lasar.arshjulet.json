@@ -1,0 +1,30 @@
+{
+  "format": "arshjulet",
+  "version": 1,
+  "wheel": {
+    "title": "Exempel: Skolans kvalitetsarbete",
+    "year": 2026,
+    "startMonth": 8,
+    "categories": [
+      { "id": "kvalitet", "name": "Kvalitetsarbete", "color": "blue" },
+      { "id": "undervisning", "name": "Undervisning och bedömning", "color": "green" },
+      { "id": "elevhalsa", "name": "Elevhälsa och trygghet", "color": "orange" },
+      { "id": "samverkan", "name": "Vårdnadshavare", "color": "teal" }
+    ],
+    "activities": [
+      { "name": "Nulägesanalys", "categoryId": "kvalitet", "start": "08-10", "end": "09-18", "owner": "Rektor" },
+      { "name": "Insatser genomförs", "categoryId": "kvalitet", "start": "09-21", "end": "04-30", "owner": "Arbetslag" },
+      { "name": "Halvtidsavstämning", "categoryId": "kvalitet", "start": "01-18", "owner": "Rektor" },
+      { "name": "Utvärdering och ny plan", "categoryId": "kvalitet", "start": "05-03", "end": "06-18", "owner": "Rektor" },
+      { "name": "Kartläggning i ämnena", "categoryId": "undervisning", "start": "08-24", "end": "09-30", "owner": "Lärare" },
+      { "name": "Betygssättning höst", "categoryId": "undervisning", "start": "12-01", "end": "12-18", "owner": "Lärare" },
+      { "name": "Betygssättning vår", "categoryId": "undervisning", "start": "05-24", "end": "06-11", "owner": "Lärare" },
+      { "name": "Trygghetsenkät", "categoryId": "elevhalsa", "start": "10-05", "end": "10-23", "owner": "Trygghetsteam" },
+      { "name": "Plan mot kränkande behandling", "categoryId": "elevhalsa", "start": "11-02", "end": "12-11", "owner": "Trygghetsteam" },
+      { "name": "Överlämningar", "categoryId": "elevhalsa", "start": "04-12", "end": "06-04", "owner": "Specialpedagog" },
+      { "name": "Föräldramöte", "categoryId": "samverkan", "start": "09-09", "owner": "Mentor" },
+      { "name": "Utvecklingssamtal höst", "categoryId": "samverkan", "start": "10-12", "end": "11-13", "owner": "Mentor" },
+      { "name": "Utvecklingssamtal vår", "categoryId": "samverkan", "start": "02-22", "end": "03-26", "owner": "Mentor" }
+    ]
+  }
+}

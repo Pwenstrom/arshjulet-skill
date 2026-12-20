@@ -1,0 +1,35 @@
+{
+  "format": "arshjulet",
+  "version": 1,
+  "wheel": {
+    "title": "Exempel: Budget och uppföljning",
+    "year": 2027,
+    "startMonth": 1,
+    "categories": [
+      { "id": "ekonomi", "name": "Ekonomi", "color": "blue" },
+      { "id": "politik", "name": "Nämnd och beslut", "color": "purple" },
+      { "id": "personal", "name": "Personal och arbetsmiljö", "color": "green" },
+      { "id": "kvalitet", "name": "Kvalitet och uppföljning", "color": "yellow" }
+    ],
+    "activities": [
+      { "name": "Bokslut", "categoryId": "ekonomi", "start": "01-07", "end": "02-12", "owner": "Ekonom" },
+      { "name": "Budgetdialoger", "categoryId": "ekonomi", "start": "03-15", "end": "04-30", "owner": "Verksamhetschef", "note": "Ett möte per enhet. Ta med volymer och kända förändringar." },
+      { "name": "Budgetförslag skrivs", "categoryId": "ekonomi", "start": "05-01", "end": "06-11", "owner": "Ekonom" },
+      { "name": "Delårsbokslut", "categoryId": "ekonomi", "start": "09-01", "end": "09-24", "owner": "Ekonom" },
+      { "name": "Internbudget fördelas", "categoryId": "ekonomi", "start": "11-08", "end": "12-17", "owner": "Verksamhetschef" },
+      { "name": "Nämnden godkänner årsredovisning", "categoryId": "politik", "start": "02-24", "owner": "Förvaltningschef" },
+      { "name": "Beslut om budgetförslag", "categoryId": "politik", "start": "06-16", "owner": "Förvaltningschef" },
+      { "name": "Delårsrapport till nämnden", "categoryId": "politik", "start": "10-06", "owner": "Förvaltningschef" },
+      { "name": "Beslut om internbudget", "categoryId": "politik", "start": "12-15", "owner": "Förvaltningschef" },
+      { "name": "Medarbetarsamtal", "categoryId": "personal", "start": "02-01", "end": "03-31", "owner": "Enhetschef" },
+      { "name": "Skyddsrond", "categoryId": "personal", "start": "04-12", "end": "04-23", "owner": "Enhetschef" },
+      { "name": "Lönesamtal", "categoryId": "personal", "start": "05-03", "end": "05-28", "owner": "Enhetschef" },
+      { "name": "Medarbetarenkät", "categoryId": "personal", "start": "09-13", "end": "10-08", "owner": "HR" },
+      { "name": "Uppföljning av arbetsmiljöarbetet", "categoryId": "personal", "start": "11-01", "end": "11-30", "owner": "Enhetschef" },
+      { "name": "Verksamhetsberättelse", "categoryId": "kvalitet", "start": "01-11", "end": "02-19", "owner": "Kvalitetsutvecklare" },
+      { "name": "Uppföljning av mål", "categoryId": "kvalitet", "start": "05-10", "end": "06-04", "owner": "Kvalitetsutvecklare" },
+      { "name": "Egenkontroll", "categoryId": "kvalitet", "start": "08-23", "end": "10-15", "owner": "Enhetschef" },
+      { "name": "Verksamhetsplan för nästa år", "categoryId": "kvalitet", "start": "10-18", "end": "12-10", "owner": "Verksamhetschef" }
+    ]
+  }
+}
